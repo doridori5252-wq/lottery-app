@@ -254,6 +254,7 @@ async function fetchLottoRound(round, fetcher) {
 
 // Static Korean Lotto data (real results, updated periodically)
 const STATIC_LOTTO_DATA = [
+  {round:1251,date:'2026-11-21',main:[14,18,19,29,40,45],special:1},
   {round:1250,date:'2026-11-14',main:[1,5,18,23,27,28],special:8},
   {round:1249,date:'2026-11-07',main:[2,11,16,25,34,35],special:14},
   {round:1248,date:'2026-10-31',main:[16,18,27,36,38,42],special:22},
